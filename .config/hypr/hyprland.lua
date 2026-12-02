@@ -31,11 +31,11 @@ require("default.hypr.toggles")
 
 -- Keep Codex/ChatGPT completion notifications from stealing focus or changing
 -- the current Hyprland workspace.
-o.window("^(ChatGPT|chatgpt)$", {
-  focus_on_activate = false,
-  idle_inhibit = "always",
-})
-
+-- o.window("^(ChatGPT|chatgpt)$", {
+--   focus_on_activate = false,
+--   idle_inhibit = "always",
+-- })
+--
 -- Keep Telegram's media viewer separate from the tiled/fullscreen main window.
 -- The content match limits this to photo and video windows, not the chat window.
 o.window({ class = "^org\\.telegram\\.desktop$", content = "photo" }, {
@@ -46,3 +46,4 @@ o.window({ class = "^org\\.telegram\\.desktop$", content = "video" }, {
   float = true,
   center = true,
 })
+

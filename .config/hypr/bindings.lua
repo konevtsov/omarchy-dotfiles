@@ -17,6 +17,12 @@
 
 o.bind("SUPER + SHIFT + T", "Telegram", { launch = "telegram-desktop" })
 
+-- Mark quick input and global task stop.
+local mark = o.shell_quote(os.getenv("HOME") .. "/.local/bin/mark")
+o.rebind("SUPER + grave", "Mark quick input", mark .. " quick")
+hl.unbind("SUPER + SHIFT + grave")
+o.bind("SUPER + CTRL + Escape", "Stop Mark", mark .. " stop")
+
 -- Replace the default ChatGPT web app binding with the Codex CLI.
 hl.unbind("SUPER + SHIFT + A")
 o.bind("SUPER + SHIFT + A", "Codex", { tui = "codex" })
@@ -49,3 +55,11 @@ o.bind("SUPER + SHIFT + E", "Gmail", { webapp = "https://mail.google.com/mail/u/
 -- o.bind("SUPER + SHIFT + S", nil, "omarchy-capture-screenshot")
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, "omarchy-shell shell toggle omarchy.emojis")
+
+-- Dictation keys from before Alt + Space and Right Alt became the defaults.
+-- Remove these lines to give the keys back to applications.
+if o.dictation_installed and o.dictation_installed() then
+  o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
+end
+

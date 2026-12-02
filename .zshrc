@@ -162,6 +162,7 @@ alias k=kubectl
 # Nvim and experiments
 alias n=nvim
 alias nh="env NVIM_APPNAME=nvim-by-hands nvim"
+alias mn="env NVIM_APPNAME=my-nvim nvim ~/.config/my-nvim/"
 alias nk="env NVIM_APPNAME=nvim-kickstart nvim ~/.config/nvim-kickstart/"
 alias nn="/usr/bin/nvim"
 
@@ -180,3 +181,4 @@ alias nz="n ~/.zshrc"
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 export PATH=$PATH:~/.scripts
+export PATH=$PATH:~/pg/pg-build/install/bin/

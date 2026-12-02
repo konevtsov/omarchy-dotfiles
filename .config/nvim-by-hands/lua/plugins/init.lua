@@ -42,7 +42,6 @@ local vim_plugins_ok, vim_plugins_not_ok = pcall(vim.pack.add, {
 	"https://github.com/folke/which-key.nvim",
 
 	-- Git
-	"https://github.com/lewis6991/gitsigns.nvim",
 }, {
 	load = true,
 })
@@ -55,6 +54,5 @@ vim.cmd.colorscheme("catppuccin")
 require("plugins.snacks")
 require("plugins.neotree")
 require("plugins.which-key")
-require("plugins.gitsigns")
 require("plugins.treesitter")
 require("plugins.lualine")

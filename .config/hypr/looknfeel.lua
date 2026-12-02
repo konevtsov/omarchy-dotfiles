@@ -9,8 +9,8 @@ hl.animation({
   style = "slidefade",
 })
 
--- Keep all application windows fully opaque.
-o.window({ tag = "default-opacity" }, { opacity = "1 1" })
+-- Keep every window fully opaque, including windows tagged for transparency.
+o.window(".*", { opacity = "1 override 1 override" })
 
 -- Keep scrolling-layout columns nearly full-width and remove Hyprland window borders.
 hl.config({
@@ -19,18 +19,18 @@ hl.config({
 })
 
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#general
--- hl.config({
---   general = {
---     -- No gaps between windows or borders.
---     gaps_in = 5,
---     gaps_out = 5,
---     -- border_size = 0,
---
---     -- Change to niri-like side-scrolling layout.
---     layout = "scrolling",
---   },
--- })
---
+hl.config({
+  general = {
+    -- No gaps between windows or borders.
+    gaps_in = 10,
+    gaps_out = 10,
+    -- border_size = 0,
+
+    -- Change to niri-like side-scrolling layout.
+    layout = "scrolling",
+  },
+})
+
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#decoration
 hl.config({
   decoration = {
@@ -70,3 +70,8 @@ o.window({ tag = "pop" }, { rounding = 0 })
 --     column_width = 0.97,
 --   },
 -- })
+
+-- Opt another application in to Omarchy's standard transparency.
+-- Find its class with: hyprctl clients
+-- o.transparent_window("my-app")
+-- o.transparent_window("my-app", "0.9 0.85") -- Custom active/inactive opacity.
