@@ -1,0 +1,110 @@
+{
+  "files.autoSave": "onFocusChange",
+  "terminal.integrated.cursorStyle": "line",
+  "chat.commandCenter.enabled": false,
+  "workbench.navigationControl.enabled": false,
+  "workbench.panel.showLabels": false,
+  "workbench.settings.applyToAllProfiles": [
+
+  ],
+  "liveServer.settings.donotVerifyTags": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.autoClosingQuotes": "always",
+  "editor.hideCursorInOverviewRuler": true,
+  "git.openRepositoryInParentFolders": "never",
+  "vs-kubernetes": {
+    "vs-kubernetes.minikube-show-information-expiration": "2025-06-07T18:02:30.774Z"
+  },
+  "git.confirmSync": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.completeFunctionParens": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "explorer.compactFolders": false,
+  "workbench.editor.empty.hint": "hidden",
+  "json.schemas": [],
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "chat.agent.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "go": false,
+    "python": false
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+
+  // To improve performance
+  "go.toolsManagement.autoUpdate": true,
+  "workbench.startupEditor": "none",
+  "chat.viewSessions.orientation": "stacked",
+  "workbench.colorTheme": "pustota",
+  "terminal.integrated.initialHint": false,
+  "update.showReleaseNotes": false,
+  "update.titleBar": false,
+  "workbench.layoutControl.enabled": false,
+  "window.menuBarVisibility": "compact",
+
+  // My settings -------------------
+  "security.workspace.trust.enabled": false,
+
+  // Tabs
+  "workbench.editor.showTabs": "single",
+  "workbench.showIcons": false,
+  "workbench.editor.labelFormat": "medium",
+  "breadcrumbs.enabled": false,
+
+  // activityBar
+  "workbench.acrivityBar.location": "hidden",
+  "workbench.sideBar.location": "right",
+
+  // UI
+  "workbench.experimental.modernUI": false,
+  "workbench.browser.showInTitleBar": false,
+  "workbench.editor.enablePreview": false,
+  "workbench.activityBar.location": "hidden",
+
+  // VIM
+  "vim.easymotion": true,
+  "vim.incsearch": true,
+  "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": false,
+  "vim.hlsearch": true,
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "j"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>", "d"],
+      "after": ["d", "d"]
+    },
+    {
+      "before": ["<C-n>"],
+      "commands": [":nohl"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["lineBreakInsert"],
+      "silent": true
+    }
+  ],
+  "vim.leader": "<space>",
+  "vim.handleKeys": {
+    "<C-a>": false,
+    "<C-f>": false
+  },
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  }
+
+}
