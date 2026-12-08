@@ -16,6 +16,7 @@
 -- o.bind("SUPER + SHIFT + R", "SSH", "alacritty -e ssh your-server")
 
 o.bind("SUPER + SHIFT + T", "Telegram", { launch = "telegram-desktop" })
+hl.unbind("SUPER + SHIFT + V")
 
 -- Mark quick input and global task stop.
 local mark = o.shell_quote(os.getenv("HOME") .. "/.local/bin/mark")
@@ -48,8 +49,8 @@ o.bind("SUPER + ALT + L", "Lock system", "omarchy-system-lock")
 hl.unbind("SUPER + SHIFT + C")
 o.bind("SUPER + SHIFT + C", "Google Calendar", { webapp = "https://calendar.google.com/calendar/u/0/r" })
 
-hl.unbind("SUPER + SHIFT + E")
-o.bind("SUPER + SHIFT + E", "Gmail", { webapp = "https://mail.google.com/mail/u/0/#inbox" })
+o.rebind("SUPER + SHIFT + G", "Gmail", { webapp = "https://mail.google.com/mail/u/0/#inbox" })
+o.rebind("SUPER + SHIFT + E", "Visual Studio Code", { launch = "code" })
 
 -- Logitech MX Keys examples:
 -- o.bind("SUPER + SHIFT + S", nil, "omarchy-capture-screenshot")

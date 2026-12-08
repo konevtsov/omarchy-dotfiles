@@ -46,6 +46,13 @@
   "workbench.startupEditor": "none",
   "chat.viewSessions.orientation": "stacked",
   "workbench.colorTheme": "pustota",
+  "workbench.colorCustomizations": {
+    "[pustota]": {
+      "list.focusForeground": "#f5d37a",
+      "list.focusBackground": "#202a36",
+      "list.focusAndSelectionOutline": "#e6b450"
+    }
+  },
   "terminal.integrated.initialHint": false,
   "update.showReleaseNotes": false,
   "update.titleBar": false,
@@ -63,7 +70,6 @@
 
   // activityBar
   "workbench.acrivityBar.location": "hidden",
-  "workbench.sideBar.location": "right",
 
   // UI
   "workbench.experimental.modernUI": false,
@@ -85,6 +91,16 @@
   ],
   "vim.normalModeKeyBindingsNonRecursive": [
     {
+      "before": ["<C-h>"],
+      "commands": ["workbench.action.focusSideBar"],
+      "silent": true
+    },
+    {
+      "before": ["<C-l>"],
+      "commands": ["workbench.action.focusFirstEditorGroup"],
+      "silent": true
+    },
+    {
       "before": ["<leader>", "d"],
       "after": ["d", "d"]
     },
@@ -101,10 +117,13 @@
   "vim.leader": "<space>",
   "vim.handleKeys": {
     "<C-a>": false,
-    "<C-f>": false
+    "<C-f>": false,
+    "<C-h>": true,
+    "<C-l>": true
   },
   "extensions.experimental.affinity": {
     "vscodevim.vim": 1
-  }
+  },
+  "workbench.browser.openLocalhostLinks": false
 
 }
