@@ -1,0 +1,11 @@
+{
+  "name": "dotfiles-toggle",
+  "publisher": "local",
+  "displayName": "Toggle Dotfiles",
+  "version": "1.0.0",
+  "engines": {"vscode": "^1.85.0"},
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [{"command": "local.toggleDotfiles", "title": "Explorer: Toggle Dotfiles"}]
+  }
+}

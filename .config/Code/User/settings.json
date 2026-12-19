@@ -1,4 +1,8 @@
 {
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 10,
+  "workbench.editor.limit.perEditorGroup": true,
+  "workbench.editor.limit.excludeDirty": false,
   "files.autoSave": "onFocusChange",
   "terminal.integrated.cursorStyle": "line",
   "chat.commandCenter.enabled": false,

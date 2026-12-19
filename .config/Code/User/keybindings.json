@@ -1,6 +1,61 @@
 // Place your key bindings in this file to override the defaults
 [
     {
+        "key": "shift+h",
+        "command": "editor.action.startFindReplaceAction",
+        "when": "editorTextFocus && !editorReadonly && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+h",
+        "command": "local.toggleDotfiles",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "r",
+        "command": "renameFile",
+        "when": "filesExplorerFocus && !inputFocus && !explorerResourceReadonly && !explorerResourceIsRoot"
+    },
+    {
+        "key": "u",
+        "command": "undo",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "m",
+        "command": "filesExplorer.cut",
+        "when": "filesExplorerFocus && !inputFocus && !explorerResourceReadonly && !explorerResourceIsRoot"
+    },
+    {
+        "key": "y",
+        "command": "filesExplorer.copy",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "p",
+        "command": "filesExplorer.paste",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "tab",
+        "command": "list.toggleSelection",
+        "when": "filesExplorerFocus && listFocus && !inputFocus"
+    },
+    {
+        "key": "shift+tab",
+        "command": "list.clear",
+        "when": "filesExplorerFocus && listFocus && !inputFocus"
+    },
+    {
+        "key": "a",
+        "command": "explorer.newFile",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "d",
+        "command": "deleteFile",
+        "when": "filesExplorerFocus && !inputFocus && !explorerResourceReadonly && !explorerResourceIsRoot"
+    },
+    {
         "key": "j",
         "command": "list.focusDown",
         "when": "listFocus && !inputFocus"
@@ -9,6 +64,11 @@
         "key": "k",
         "command": "list.focusUp",
         "when": "listFocus && !inputFocus"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "list.toggleExpand",
+        "when": "filesExplorerFocus && listFocus && !inputFocus"
     },
     {
         "key": "h",
@@ -91,7 +151,12 @@
     {
         "key": "ctrl+d",
         "command": "workbench.action.quickOpenPreviousRecentlyUsedEditorInGroup",
-        "when": "!activeEditorGroupEmpty"
+        "when": "!activeEditorGroupEmpty && !inEditorsPicker"
+    },
+    {
+        "key": "ctrl+d",
+        "command": "workbench.action.quickOpenNavigateNextInEditorPicker",
+        "when": "inQuickOpen && inEditorsPicker"
     },
     {
         "key": "ctrl+tab",
