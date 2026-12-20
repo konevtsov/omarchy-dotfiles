@@ -1,0 +1,23 @@
+{
+  "name":"codex-actions","publisher":"local","displayName":"Codex Prompt",
+  "version":"1.1.0","engines":{"vscode":"^1.90.0"},"main":"./extension.js",
+  "activationEvents":["onStartupFinished"],
+  "capabilities":{"untrustedWorkspaces":{"supported":false}},
+  "contributes":{
+    "commands":[
+      {"command":"localCodex.menu","title":"Codex: Ask"},
+      {"command":"localCodex.accept","title":"Codex: Apply","icon":"$(check)"},
+      {"command":"localCodex.reject","title":"Codex: Discard","icon":"$(close)"}
+    ],
+    "menus":{
+      "editor/title":[
+        {"command":"localCodex.accept","when":"resourceScheme == codex-proposal","group":"navigation@1"},
+        {"command":"localCodex.reject","when":"resourceScheme == codex-proposal","group":"navigation@2"}
+      ],
+      "commandPalette":[
+        {"command":"localCodex.accept","when":"resourceScheme == codex-proposal"},
+        {"command":"localCodex.reject","when":"resourceScheme == codex-proposal"}
+      ]
+    }
+  }
+}

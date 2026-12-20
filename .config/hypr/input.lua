@@ -18,3 +18,6 @@ hl.config({
     },
   },
 })
+
+-- Speed up touchpad scrolling in Happ.
+o.window("Happ", { scroll_touchpad = 2.0 })

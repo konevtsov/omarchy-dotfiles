@@ -1,5 +1,31 @@
 // Place your key bindings in this file to override the defaults
 [
+    // VS Code handles the Space prefix while the sidebar is visible.
+    {
+        "key": "space e",
+        "command": "workbench.action.toggleSidebarVisibility",
+        "when": "editorTextFocus && vim.mode == 'Normal' && sideBarVisible"
+    },
+    {
+        "key": "space a",
+        "command": "localCodex.menu",
+        "when": "editorTextFocus && vim.mode == 'Normal' && sideBarVisible"
+    },
+    {
+        "key": "space d",
+        "command": "vim.remap",
+        "args": { "after": ["d", "d"] },
+        "when": "editorTextFocus && vim.mode == 'Normal' && sideBarVisible"
+    },
+    {
+        "key": "space e",
+        "command": "workbench.action.toggleSidebarVisibility",
+        "when": "filesExplorerFocus && !inputFocus"
+    },
+    {
+        "key": "ctrl+shift+e",
+        "command": "-workbench.view.explorer"
+    },
     {
         "key": "shift+h",
         "command": "editor.action.startFindReplaceAction",
@@ -186,5 +212,15 @@
             "key": "ctrl+.",
             "command": "-editor.action.quickFix",
             "when": "editorHasCodeActionsProvider && textInputFocus && !editorReadonly"
-        }
+        },
+    {
+        "key": "tab",
+        "command": "selectNextCodeAction",
+        "when": "codeActionMenuVisible"
+    },
+    {
+        "key": "shift+tab",
+        "command": "selectPrevCodeAction",
+        "when": "codeActionMenuVisible"
+    }
 ]

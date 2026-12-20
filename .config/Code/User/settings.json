@@ -93,7 +93,24 @@
       "after": ["<Esc>"]
     }
   ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>", "a"],
+      "commands": ["localCodex.menu"],
+      "silent": true
+    }
+  ],
   "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>", "e"],
+      "commands": ["workbench.files.action.focusFilesExplorer"],
+      "silent": true
+    },
+    {
+      "before": ["<leader>", "a"],
+      "commands": ["localCodex.menu"],
+      "silent": true
+    },
     {
       "before": ["<C-h>"],
       "commands": ["workbench.action.focusSideBar"],
