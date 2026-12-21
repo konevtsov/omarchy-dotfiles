@@ -222,5 +222,9 @@
         "key": "shift+tab",
         "command": "selectPrevCodeAction",
         "when": "codeActionMenuVisible"
+    },
+    {
+        "key": "ctrl+shift+e",
+        "command": "workbench.view.explorer"
     }
 ]
