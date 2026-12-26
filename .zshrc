@@ -158,6 +158,7 @@ fi
 alias c=codex
 alias python=python3
 alias k=kubectl
+alias cmt="cd $(mktemp -d)"
 
 # Nvim and experiments
 alias n=nvim

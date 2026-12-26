@@ -1,4 +1,5 @@
 {
+  "window.zoomLevel": 1,
   "workbench.editor.limit.enabled": true,
   "workbench.editor.limit.value": 10,
   "workbench.editor.limit.perEditorGroup": true,
@@ -145,6 +146,8 @@
   "extensions.experimental.affinity": {
     "vscodevim.vim": 1
   },
-  "workbench.browser.openLocalhostLinks": false
+  "workbench.browser.openLocalhostLinks": false,
+  "markdown-preview-enhanced.previewTheme": "atom-dark.css",
+  "markdown-preview-enhanced.revealjsTheme": "vscode.css"
 
 }
