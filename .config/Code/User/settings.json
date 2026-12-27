@@ -86,6 +86,9 @@
   "vim.easymotion": true,
   "vim.incsearch": true,
   "vim.useSystemClipboard": true,
+  "vim.highlightedyank.enable": true,
+  "vim.highlightedyank.color": "#273747",
+  "vim.highlightedyank.duration": 150,
   "vim.useCtrlKeys": false,
   "vim.hlsearch": true,
   "vim.insertModeKeyBindings": [
@@ -96,12 +99,20 @@
   ],
   "vim.visualModeKeyBindingsNonRecursive": [
     {
+      "before": ["d"],
+      "after": ["\"", "_", "d"]
+    },
+    {
       "before": ["<leader>", "a"],
       "commands": ["localCodex.menu"],
       "silent": true
     }
   ],
   "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["d"],
+      "after": ["\"", "_", "d"]
+    },
     {
       "before": ["<leader>", "e"],
       "commands": ["workbench.files.action.focusFilesExplorer"],
@@ -124,7 +135,7 @@
     },
     {
       "before": ["<leader>", "d"],
-      "after": ["d", "d"]
+      "after": ["\"", "_", "d", "d"]
     },
     {
       "before": ["<C-n>"],
