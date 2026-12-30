@@ -226,5 +226,15 @@
     {
         "key": "ctrl+shift+e",
         "command": "workbench.view.explorer"
+    },
+    {
+        "key": "alt+f8",
+        "command": "-editor.action.marker.next",
+        "when": "editorFocus"
+    },
+    {
+        "key": "ctrl+alt+enter",
+        "command": "editor.action.marker.next",
+        "when": "editorFocus"
     }
 ]
